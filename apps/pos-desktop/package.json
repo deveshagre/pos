@@ -1,0 +1,36 @@
+{
+  "name": "@pos/pos-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 1420",
+    "build": "vite build",
+    "preview": "vite preview --port 1420",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@pos/business-logic": "workspace:*",
+    "@pos/database": "workspace:*",
+    "@pos/permissions": "workspace:*",
+    "@pos/types": "workspace:*",
+    "@pos/ui": "workspace:*",
+    "@pos/validation": "workspace:*",
+    "@tauri-apps/api": "^2.13.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "5.9.3",
+    "vite": "^8.4.6"
+  }
+}
